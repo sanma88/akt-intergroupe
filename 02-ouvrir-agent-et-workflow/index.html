@@ -18,7 +18,7 @@
 <main><article id="contenu" tabindex="-1">
 <p class="eyebrow">Étape 2</p>
 <h1>Ouvrir votre agent et votre workflow</h1>
-<nav class="page-toc" aria-label="Sommaire de la page"><details><summary>Sommaire de la page</summary><ol><li><a href="#ce-quil-vous-faut">Ce qu&#39;il vous faut</a></li><li><a href="#trois-comptes-trois-roles">Trois comptes, trois rôles</a></li><li><a href="#pas-a-pas">Pas à pas</a></li><li><a href="#verifiez-hors-de-la-machine">Vérifiez hors de la machine</a></li><li><a href="#pourquoi-tant-de-branchements">Pourquoi tant de branchements</a></li><li><a href="#si-un-compte-ne-fonctionne-pas">Si un compte ne fonctionne pas</a></li><li><a href="#si-ca-ne-marche-pas">Si ça ne marche pas</a></li><li><a href="#si-vous-avez-de-lavance">Si vous avez de l&#39;avance</a></li><li><a href="#et-chez-vous">Et chez vous ?</a></li></ol></details></nav>
+<nav class="page-toc" aria-label="Sommaire de la page"><details><summary>Sommaire de la page</summary><ol><li><a href="#ce-quil-vous-faut">Ce qu&#39;il vous faut</a></li><li><a href="#trois-comptes-trois-roles">Trois comptes, trois rôles</a></li><li><a href="#pas-a-pas">Pas à pas</a></li><li><a href="#verifiez-hors-de-la-machine">Vérifiez hors de la machine</a></li><li><a href="#pourquoi-tant-de-branchements">Pourquoi tant de branchements</a></li><li><a href="#si-un-compte-ne-fonctionne-pas">Si un compte ne fonctionne pas</a></li><li><a href="#si-ca-ne-marche-pas">Si ça ne marche pas</a></li><li><a href="#si-vous-avez-de-lavance">Si vous avez de l&#39;avance</a></li></ol></details></nav>
 <p>Nadia n&#39;a pas de service informatique sous la main, et elle ne veut rien installer sur son portable. Pour essayer une IA sur son dossier, il lui faut trois choses : un endroit où la machine tourne, un moteur à lui prêter, et une boîte e-mail où la machine peut lui écrire. Les trois s&#39;ouvrent depuis un navigateur.</p>
 <p>À la fin de cette page, votre assistant vous a envoyé un e-mail de test, et c&#39;est vous qui avez autorisé l&#39;envoi.</p>
 <p>L&#39;agent et le workflow sont prêts, dans deux fichiers. Vous les importez, puis vous branchez vos propres comptes dessus. Tout se passe dans des onglets.</p>
@@ -115,7 +115,7 @@
 </div></li>
 </ol>
 <div class="callout callout-warning" role="note" aria-labelledby="encadre-2"><p class="callout-title" id="encadre-2">Attention</p>
-<p>L&#39;accès que n8n demande à votre boîte Gmail est étendu : lire, envoyer et supprimer des messages. L&#39;assistant de l&#39;atelier ne s&#39;en sert que pour vous écrire à vous-même, mais l&#39;autorisation, elle, couvre toute la boîte. C&#39;est la raison de l&#39;adresse secondaire, et vous retirerez cet accès à l&#39;étape 7.</p>
+<p>L&#39;accès que n8n demande à votre boîte Gmail est étendu : lire, envoyer et supprimer des messages. L&#39;assistant de l&#39;atelier ne s&#39;en sert que pour vous écrire à vous-même, mais l&#39;autorisation, elle, couvre toute la boîte. C&#39;est la raison de l&#39;adresse secondaire, et vous retirerez cet accès avant de quitter la salle.</p>
 </div>
 <h2 id="verifiez-hors-de-la-machine">Vérifiez hors de la machine</h2>
 <p>Votre assistant affirme que l&#39;e-mail est parti. Une affirmation de la machine ne vaut pas constat : allez voir.</p>
@@ -157,20 +157,17 @@
 </tbody></table>
 </div>
 <p>Un compte NVIDIA refusé, ou une boîte Gmail inutilisable ce jour-là, compte comme un compte qui ne fonctionne pas, au même titre qu&#39;un portable verrouillé.</p>
-<p>Sur trace, vous prenez les mêmes décisions que les autres, dans votre note, sans avoir manipulé l&#39;outil pour cette approche. La trace s&#39;ouvre à l&#39;écran, depuis la page <a href="../09-en-cas-de-blocage/index.html#les-traces">En cas de blocage</a>. Vous pouvez finir votre ouverture de compte à la pause, sans obligation, ou chez vous avec la page <a href="../07-apres-atelier/index.html">Après l&#39;atelier</a>.</p>
+<p>Sur trace, vous prenez les mêmes décisions que les autres, dans votre note, sans avoir manipulé l&#39;outil pour cette approche. Le formateur affiche la trace à l&#39;écran. Vous pouvez finir votre ouverture de compte à la pause, sans obligation.</p>
 <h2 id="si-ca-ne-marche-pas">Si ça ne marche pas</h2>
 <p><strong>L&#39;exécution affiche « Error in sub-node &#39;Modèle NVIDIA&#39; ».</strong>
 Cliquez sur « Open node ». Si le nœud affiche « Node does not have any credentials set », il n&#39;a pas reçu votre identifiant. Reprenez le geste 5 dans le montage où l&#39;erreur apparaît.</p>
 <p><strong>L&#39;exécution affiche « Authorization failed - please check your credentials ».</strong>
-La clé est refusée. Vérifiez la clé dans votre identifiant, puis que le champ « Model » contient toujours la ligne entre accolades du geste 5. Si l&#39;erreur persiste, prévenez le formateur et consultez la page <a href="../09-en-cas-de-blocage/index.html">En cas de blocage</a>.</p>
+La clé est refusée. Vérifiez la clé dans votre identifiant, puis que le champ « Model » contient toujours la ligne entre accolades du geste 5. Si l&#39;erreur persiste, prévenez le formateur.</p>
 <p><strong>NVIDIA ou n8n refuse votre inscription, ou un code n&#39;arrive pas.</strong>
 N&#39;y passez pas la matinée. Prévenez le formateur et continuez avec le compte de votre partenaire, selon le tableau ci-dessus.</p>
 <h2 id="si-vous-avez-de-lavance">Si vous avez de l&#39;avance</h2>
 <p>Aidez votre partenaire, puis votre voisin.</p>
 <p>Ensuite, ouvrez le workflow « Offre reçue » sans rien lancer, et lisez les notes de couleur de gauche à droite. Cherchez le cadre où une IA intervient, et celui qui annonce « Ici, pas d&#39;IA ».</p>
-<h2 id="et-chez-vous">Et chez vous ?</h2>
-<p>Quelques gestes suffisent à ouvrir une boîte e-mail à un outil en ligne. Dans votre organisation, qui a le droit de faire ce geste avec une boîte professionnelle, et qui le saurait si quelqu&#39;un le faisait demain ?</p>
-<p><strong>Arrêtez-vous ici.</strong> Le formateur fait le point avec la salle avant l&#39;étape 3.</p>
 <nav class="step-nav" aria-label="Étape précédente et étape suivante"><a class="step-nav-link step-nav-previous" href="../01-agent-au-travail/index.html"><span class="step-nav-label">Étape précédente</span><span class="step-nav-title">1. L&#39;agent au travail</span></a><a class="step-nav-link step-nav-next" href="../03-meme-tache-deux-facons/index.html"><span class="step-nav-label">Étape suivante</span><span class="step-nav-title">3. Même tâche, deux façons</span></a></nav>
 </article></main>
 <footer class="site-footer"><p>Une IA qui agit. Une entreprise qui garde les commandes.</p><p>Support des participants · hi-ha.be</p></footer>
