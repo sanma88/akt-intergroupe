@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Ouvrir votre agent et votre workflow · hi-ha.be</title>
+<link rel="icon" href="../assets/lockup-mono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header"><div class="site-header-inner"><a class="brand" href="../index.html" aria-label="hi-ha.be, accueil du support"><img class="brand-logo" src="../assets/lockup-mono.svg" alt="hi-ha.be" width="715" height="953"><span class="brand-title">Une IA qui agit. Une entreprise qui garde les commandes.</span></a><nav class="site-nav" aria-label="Navigation du support"><a href="../index.html#etapes">Toutes les étapes</a></nav></div></header>
+<main><article id="contenu" tabindex="-1">
+<p class="eyebrow">Étape 2</p>
+<h1>Ouvrir votre agent et votre workflow</h1>
+<nav class="page-toc" aria-label="Sommaire de la page"><details><summary>Sommaire de la page</summary><ol><li><a href="#ce-que-cette-page-nest-pas">Ce que cette page n&#39;est pas</a></li><li><a href="#ce-quil-vous-faut">Ce qu&#39;il vous faut</a></li><li><a href="#trois-comptes-trois-roles">Trois comptes, trois rôles</a></li><li><a href="#pas-a-pas">Pas à pas</a></li><li><a href="#verifiez-hors-de-la-machine">Vérifiez hors de la machine</a></li><li><a href="#pourquoi-tant-de-branchements">Pourquoi tant de branchements</a></li><li><a href="#si-un-compte-ne-fonctionne-pas">Si un compte ne fonctionne pas</a></li><li><a href="#si-ca-ne-marche-pas">Si ça ne marche pas</a></li><li><a href="#si-vous-avez-de-lavance">Si vous avez de l&#39;avance</a></li><li><a href="#et-chez-vous">Et chez vous ?</a></li></ol></details></nav>
+<p>Nadia n&#39;a pas de service informatique sous la main, et elle ne veut rien installer sur son portable. Pour essayer une IA sur son dossier, il lui faut trois choses : un endroit où la machine tourne, un moteur à lui prêter, et une boîte e-mail où la machine peut lui écrire. Les trois s&#39;ouvrent depuis un navigateur.</p>
+<p>À la fin de cette page, votre assistant vous a envoyé un e-mail de test, et c&#39;est vous qui avez autorisé l&#39;envoi.</p>
+<h2 id="ce-que-cette-page-nest-pas">Ce que cette page n&#39;est pas</h2>
+<p>Vous ne construisez rien. L&#39;agent et le workflow sont prêts, dans deux fichiers. Votre travail consiste à les importer, puis à brancher vos propres comptes dessus.</p>
+<p>Vous n&#39;installez rien non plus. Tout se passe dans des onglets.</p>
+<h2 id="ce-quil-vous-faut">Ce qu&#39;il vous faut</h2>
+<ul class="task-list" role="list">
+<li class="task"><input type="checkbox" id="tache-1" aria-labelledby="tache-1-texte"><div class="task-body" id="tache-1-texte">Votre portable, avec un navigateur à jour.</div></li>
+<li class="task"><input type="checkbox" id="tache-2" aria-labelledby="tache-2-texte"><div class="task-body" id="tache-2-texte">Votre adresse Gmail, de préférence une adresse secondaire, déjà ouverte sur ce portable.</div></li>
+<li class="task"><input type="checkbox" id="tache-3" aria-labelledby="tache-3-texte"><div class="task-body" id="tache-3-texte">Votre essai n8n Cloud, ouvert avant l&#39;atelier : l&#39;adresse de votre espace et votre mot de passe.</div></li>
+<li class="task"><input type="checkbox" id="tache-4" aria-labelledby="tache-4-texte"><div class="task-body" id="tache-4-texte">Votre clé NVIDIA, copiée avant l&#39;atelier dans une note sur votre portable.</div></li>
+<li class="task"><input type="checkbox" id="tache-5" aria-labelledby="tache-5-texte"><div class="task-body" id="tache-5-texte">Votre téléphone à portée de main. NVIDIA demande une vérification par SMS avant de générer une clé.</div></li>
+<li class="task"><input type="checkbox" id="tache-6" aria-labelledby="tache-6-texte"><div class="task-body" id="tache-6-texte">Les deux fichiers de l&#39;atelier, que le formateur met à votre disposition au début de l&#39;exercice.</div></li>
+</ul>
+<p>Pour vérifier Gmail, ouvrez-le dans un onglet : vous devez arriver dans votre boîte de réception sans qu&#39;on vous redemande un mot de passe.</p>
+<p>Si votre essai n8n Cloud ou votre clé NVIDIA manque encore, les gestes 2 et 3 vous permettent de les obtenir maintenant. Votre partenaire importe et branche de son côté pendant ce temps. Si votre boîte Gmail ne fonctionne pas aujourd&#39;hui, prévenez le formateur : vous faites l&#39;exercice avec votre partenaire, ou sur trace.</p>
+<h2 id="trois-comptes-trois-roles">Trois comptes, trois rôles</h2>
+<div class="table-scroll" role="region" aria-label="Tableau 1, à faire défiler si besoin" tabindex="0"><table>
+<thead>
+<tr>
+<th>Compte</th>
+<th>Son rôle</th>
+<th>Ce que vous lui confiez</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>n8n Cloud, à l&#39;essai</td>
+<td>l&#39;outil où tournent votre agent et votre workflow</td>
+<td>une adresse e-mail, un mot de passe</td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>il prête le modèle d&#39;IA</td>
+<td>une adresse e-mail, un mot de passe, un numéro de téléphone pour la vérification par SMS</td>
+</tr>
+<tr>
+<td>Gmail</td>
+<td>la boîte où arrivent les demandes d&#39;accord et les e-mails</td>
+<td>un accès à cette boîte, à retirer ensuite</td>
+</tr>
+</tbody></table>
+</div>
+<p>Quatre mots reviennent dans les gestes qui suivent.</p>
+<p>Le <strong>modèle</strong> est le programme qui produit du texte. C&#39;est le moteur : sans lui rien n&#39;avance, et seul il ne lit aucun fichier et n&#39;envoie rien.</p>
+<p>Une <strong>clé d&#39;API</strong> est un long mot de passe que vous remettez à un logiciel pour qu&#39;il se présente chez un fournisseur à votre place. Celui qui la détient consomme votre compte. On ne la montre pas, on ne la colle dans aucun message.</p>
+<p>Dans n8n, chaque étape d&#39;un montage est une case, appelée <strong>nœud</strong>. Le nœud « Modèle NVIDIA », par exemple, est la case où le moteur se branche.</p>
+<p>Un <strong>identifiant</strong>, dans n8n, est la fiche où une clé est rangée une fois pour toutes, sous un nom. Les nœuds ne contiennent jamais la clé : ils désignent la fiche.</p>
+<div class="callout callout-warning" role="note" aria-labelledby="encadre-1"><p class="callout-title" id="encadre-1">Attention</p>
+<p>N&#39;écrivez rien de réel dans ces outils : ni nom de client, ni chiffre de votre entreprise, ni document interne.</p>
+<p>NVIDIA réserve cet accès gratuit à l&#39;essai, hors production. Ses conditions lui permettent d&#39;utiliser ce qui est envoyé et ce qui est généré pour améliorer ses produits, modèles compris, et interdisent d&#39;y envoyer des données personnelles ou confidentielles. Le lieu où vos questions sont traitées n&#39;est pas publié. C&#39;est pour cela que tout le dossier de Nadia est inventé.</p>
+</div>
+<h2 id="pas-a-pas">Pas à pas</h2>
+<p>Sept gestes, chacun sur son portable. Votre partenaire fait les mêmes à côté de vous : avancez ensemble, et que le plus rapide aide l&#39;autre.</p>
+<ol class="steps" role="list">
+<li data-step="1"><div class="step-body"><p><strong>Gardez Gmail ouvert dans un onglet.</strong> Vous y lirez votre e-mail de test au geste 7, et un code au geste 2 si vous devez encore ouvrir votre essai n8n.</p>
+<p><strong>Ce que vous devez voir.</strong> Votre boîte de réception.</p>
+</div></li>
+<li data-step="2"><div class="step-body"><p><strong>Si votre essai n8n Cloud manque encore, inscrivez-vous maintenant.</strong> Saisissez votre adresse Gmail dans « Company email ». Vérifiez l&#39;adresse avec le code à six chiffres ou le lien « Verify my email » reçu dans l&#39;onglet voisin. Donnez le nom, le nom d&#39;espace et le mot de passe que n8n vous demande, et notez ce mot de passe dans une note sur votre portable. Répondez à la question sur la taille de votre entreprise. À l&#39;écran « Invite team members », cliquez sur « Skip ». L&#39;écran « Your instance is ready! » propose « Start automating » : cliquez dessus. Aucune carte bancaire n&#39;est demandée. Si votre espace existe déjà, connectez-vous-y, puis passez au geste 3.</p>
+<p><strong>Ce que vous devez voir.</strong> L&#39;assistant « What do you want to automate? ». Passez au geste 3.</p>
+</div></li>
+<li data-step="3"><div class="step-body"><p><strong>Si votre clé NVIDIA manque encore, demandez-la maintenant.</strong> Si vous l&#39;avez déjà, ouvrez la note où vous l&#39;avez copiée avant l&#39;atelier, copiez-la, et passez au geste 4. Sinon, dans un nouvel onglet, ouvrez <a href="https://build.nvidia.com/" rel="noopener noreferrer">build.nvidia.com</a>, puis la fiche d&#39;un modèle, et demandez une clé d&#39;API. La documentation de NVIDIA appelle cette commande « Get API Key ». NVIDIA vous demande une adresse e-mail, puis un mot de passe si vous n&#39;avez pas encore de compte. Avant de générer une clé, l&#39;écran « We&#39;ll need to verify your phone number » demande une vérification par SMS. Gardez votre téléphone à portée de main. Une fois la clé affichée, copiez-la, et collez-la aussi dans votre note.</p>
+<p><strong>Ce que vous devez obtenir.</strong> Une longue suite de caractères, copiée dans votre presse-papiers. Laissez cet onglet ouvert jusqu&#39;au geste 5.</p>
+</div></li>
+<li data-step="4"><div class="step-body"><p><strong>Importez les deux fichiers dans n8n.</strong> Dans n8n, un fichier donne un workflow. Créez un workflow vide avec le bouton « + » en haut à gauche. Dans le menu « … » de l&#39;éditeur, choisissez « Import JSON », puis le premier fichier. Recommencez dans un second workflow vide pour l&#39;autre fichier.</p>
+<p><strong>Ce que vous devez voir.</strong> Deux montages. Le premier s&#39;appelle « Assistant de Nadia » : quelques nœuds reliés à un nœud central du même nom, et trois notes de couleur, dont « Ce que l&#39;assistant peut faire » et « Le frein ». Le nom du second commence par « Offre reçue » : une ligne de nœuds de gauche à droite, dans des cadres de couleur numérotés de 1 à 6.</p>
+</div></li>
+<li data-step="5"><div class="step-body"><p><strong>Rangez votre clé dans un identifiant et branchez-le sur les deux moteurs.</strong></p>
+<ol class="steps" role="list">
+<li data-step="1"><div class="step-body">Dans « Assistant de Nadia », ouvrez le nœud « Modèle NVIDIA ».</div></li>
+<li data-step="2"><div class="step-body">Dans le champ « Credential », créez un identifiant. Son nom par défaut est « NVIDIA Nemotron account ». Collez la clé copiée au geste 3 dans « API Key », sans toucher aux autres champs, puis enregistrez.</div></li>
+<li data-step="3"><div class="step-body">Dans le workflow « Offre reçue », ouvrez à son tour le nœud « Modèle NVIDIA » et choisissez ce même identifiant dans « Credential ».</div></li>
+</ol>
+<p><strong>Ce que vous devez obtenir.</strong> Dans chacun des deux nœuds « Modèle NVIDIA », votre identifiant est sélectionné.</p>
+<p>Le message vert « Credential successfully created inside your personal space » confirme la création de l&#39;identifiant. Seule la première exécution permet de vérifier la clé.</p>
+<p>Ne touchez pas au champ « Model ». Il contient une ligne entre accolades, <code>{{ &#39;nvidia/nemotron-3.5-super-vl-120b-a12b&#39; }}</code>, qui désigne le modèle retenu pour l&#39;atelier. Ignorez le triangle rouge à côté de ce champ : il reste affiché même quand l&#39;exécution fonctionne.</p>
+</div></li>
+<li data-step="6"><div class="step-body"><p><strong>Reliez votre boîte Gmail.</strong></p>
+<ol class="steps" role="list">
+<li data-step="1"><div class="step-body">Dans « Assistant de Nadia », ouvrez l&#39;outil « Envoyer un courriel Gmail » et créez-y un identifiant Gmail avec « Sign in with Google ». Sur l&#39;écran de Google, lisez les autorisations, cochez « Tout sélectionner », puis cliquez sur « Continuer ». Choisissez l&#39;identifiant « Gmail account » dans cet outil.</div></li>
+<li data-step="2"><div class="step-body">Dans ce même outil, remplacez <code>VOTRE.ADRESSE@gmail.com</code> par votre adresse, dans le champ « To ».</div></li>
+<li data-step="3"><div class="step-body">Dans le workflow « Offre reçue », ouvrez le nœud « À remplir une fois · Votre adresse Gmail » et remplacez de même <code>VOTRE.ADRESSE@gmail.com</code> par votre adresse dans le champ <code>votre_adresse</code>.</div></li>
+<li data-step="4"><div class="step-body">Toujours dans ce workflow, choisissez « Gmail account » dans les trois nœuds « Accord humain par e-mail », « Registre : s&#39;envoyer la ligne » et « Transmettre au comité ». Ils se trouvent dans les cadres « 4 · Valider » et « 5 · Enregistrer, 6 · Transmettre ».</div></li>
+</ol>
+<p><strong>Ce que vous devez obtenir.</strong> Votre identifiant Gmail est sélectionné dans quatre nœuds, un dans l&#39;agent et trois dans le workflow. Votre adresse est écrite à deux endroits, une fois par montage.</p>
+</div></li>
+<li data-step="7"><div class="step-body"><p><strong>Demandez un e-mail de test à votre assistant.</strong></p>
+<ol class="steps" role="list">
+<li data-step="1"><div class="step-body"><p>Dans « Assistant de Nadia », cliquez sur « Open chat » en bas du canevas et envoyez cette phrase :</p>
+<div class="code-block"><div class="code-tools"><button type="button" class="copy-button" aria-label="Copier le bloc 1" aria-describedby="code-1-status" data-copy="code-1">Copier</button><span class="copy-status" id="code-1-status" role="status" aria-live="polite"></span></div><pre tabindex="0" aria-label="Bloc à copier 1"><code id="code-1">Envoie-moi un e-mail de test.</code></pre></div>
+</div></li>
+<li data-step="2"><div class="step-body"><p>Lisez le texte que l&#39;assistant propose, puis cliquez sur « Approuver ».</p>
+</div></li>
+</ol>
+<p><strong>Ce que vous devez voir.</strong> Avant votre clic, la discussion affiche « L&#39;assistant veut envoyer cet e-mail. Rien ne part sans votre accord. », puis « Objet : … », le texte de l&#39;e-mail, et les deux boutons « Approuver » et « Refuser ».</p>
+<p><strong>Ce que vous devez obtenir.</strong> Un e-mail dans votre propre boîte de réception. S&#39;il n&#39;arrive pas après votre approbation, vérifiez l&#39;adresse du champ « To » dans l&#39;outil d&#39;envoi, puis le courrier indésirable.</p>
+</div></li>
+</ol>
+<div class="callout callout-warning" role="note" aria-labelledby="encadre-2"><p class="callout-title" id="encadre-2">Attention</p>
+<p>L&#39;accès que n8n demande à votre boîte Gmail est étendu : lire, envoyer et supprimer des messages. L&#39;assistant de l&#39;atelier ne s&#39;en sert que pour vous écrire à vous-même, mais l&#39;autorisation, elle, couvre toute la boîte. C&#39;est la raison de l&#39;adresse secondaire, et vous retirerez cet accès à l&#39;étape 7.</p>
+</div>
+<h2 id="verifiez-hors-de-la-machine">Vérifiez hors de la machine</h2>
+<p>Votre assistant affirme que l&#39;e-mail est parti. Une affirmation de la machine ne vaut pas constat : allez voir.</p>
+<ul class="task-list" role="list">
+<li class="task"><input type="checkbox" id="tache-7" aria-labelledby="tache-7-texte"><div class="task-body" id="tache-7-texte">L&#39;e-mail de test est dans votre boîte de réception Gmail.</div></li>
+<li class="task"><input type="checkbox" id="tache-8" aria-labelledby="tache-8-texte"><div class="task-body" id="tache-8-texte">Son texte est celui que vous avez lu avant d&#39;approuver.</div></li>
+<li class="task"><input type="checkbox" id="tache-9" aria-labelledby="tache-9-texte"><div class="task-body" id="tache-9-texte">Il est adressé à votre propre adresse, et à personne d&#39;autre.</div></li>
+</ul>
+<h2 id="pourquoi-tant-de-branchements">Pourquoi tant de branchements</h2>
+<p><strong>Pourquoi une clé par personne.</strong> Les conditions de NVIDIA interdisent de mettre son accès à la disposition de quelqu&#39;un d&#39;autre. Chacun travaille donc avec son compte et sa clé, et répond de ce qu&#39;il envoie.</p>
+<p><strong>Pourquoi l&#39;e-mail arrive chez vous.</strong> Dans le scénario, l&#39;assistant écrit au comité de direction d&#39;Oriselle. Dans votre montage, le « comité », c&#39;est votre propre adresse, et elle est écrite dans l&#39;outil d&#39;envoi. L&#39;assistant rédige l&#39;objet et le texte. Il ne choisit pas le destinataire.</p>
+<p><strong>Pourquoi ce test avant tout le reste.</strong> Dans le détail de l&#39;exécution, vérifiez que le modèle a répondu avec votre clé et que l&#39;outil d&#39;envoi a été appelé. Dans Gmail, constatez la réception du message. Avant d&#39;approuver, avez-vous vu l&#39;attente de votre accord ? Notez ce que vous avez réellement observé : la réception seule ne prouve pas cette attente. À l&#39;étape 5, vous refuserez un envoi, ou vous le suivrez sur trace, et vous vérifierez que rien n&#39;est parti.</p>
+<p><strong>Ce que vous avez accordé, et à qui.</strong> Votre workflow est enregistré chez n8n, qui indique héberger ses essais à Francfort. Chaque question posée à l&#39;assistant, et chaque offre lue par le workflow, part chez NVIDIA, où tourne le modèle. Votre boîte Gmail est ouverte à n8n jusqu&#39;à ce que vous retiriez l&#39;accès.</p>
+<h2 id="si-un-compte-ne-fonctionne-pas">Si un compte ne fonctionne pas</h2>
+<p>Un compte qui ne fonctionne pas le jour même ne vous sort pas de l&#39;atelier. Au moment où le formateur fait le point, les rôles de votre binôme se fixent ainsi, sans changer de place.</p>
+<div class="table-scroll" role="region" aria-label="Tableau 2, à faire défiler si besoin" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dans votre binôme</th>
+<th>À l&#39;étape 3</th>
+<th>À l&#39;étape 5</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Deux comptes fonctionnent</td>
+<td>A conduit l&#39;agent, B le workflow, chacun sur son compte</td>
+<td>vous échangez</td>
+</tr>
+<tr>
+<td>Un seul compte fonctionne</td>
+<td>sur ce compte, A conduit l&#39;agent ; B travaille le workflow sur trace</td>
+<td>sur ce compte, B conduit le workflow ; A travaille le refus de l&#39;agent sur trace</td>
+</tr>
+<tr>
+<td>Aucun compte ne fonctionne</td>
+<td>A prend la trace de l&#39;agent, B celle du workflow</td>
+<td>vous échangez les traces</td>
+</tr>
+</tbody></table>
+</div>
+<p>Un compte NVIDIA refusé, ou une boîte Gmail inutilisable ce jour-là, compte comme un compte qui ne fonctionne pas, au même titre qu&#39;un portable verrouillé.</p>
+<p>Sur trace, vous prenez les mêmes décisions que les autres, dans votre note, sans avoir manipulé l&#39;outil pour cette approche. La trace s&#39;ouvre à l&#39;écran, depuis la page <a href="../09-en-cas-de-blocage/index.html#les-traces">En cas de blocage</a>. Vous pouvez finir votre ouverture de compte à la pause, sans obligation, ou chez vous avec la page <a href="../07-apres-atelier/index.html">Après l&#39;atelier</a>.</p>
+<h2 id="si-ca-ne-marche-pas">Si ça ne marche pas</h2>
+<p><strong>L&#39;exécution affiche « Error in sub-node &#39;Modèle NVIDIA&#39; ».</strong>
+Cliquez sur « Open node ». Si le nœud affiche « Node does not have any credentials set », il n&#39;a pas reçu votre identifiant. Reprenez le geste 5 dans le montage où l&#39;erreur apparaît.</p>
+<p><strong>L&#39;exécution affiche « Authorization failed - please check your credentials ».</strong>
+La clé est refusée. Vérifiez la clé dans votre identifiant, puis que le champ « Model » contient toujours la ligne entre accolades du geste 5. Si l&#39;erreur persiste, prévenez le formateur et consultez la page <a href="../09-en-cas-de-blocage/index.html">En cas de blocage</a>.</p>
+<p><strong>NVIDIA ou n8n refuse votre inscription, ou un code n&#39;arrive pas.</strong>
+N&#39;y passez pas la matinée. Prévenez le formateur et continuez avec le compte de votre partenaire, selon le tableau ci-dessus.</p>
+<h2 id="si-vous-avez-de-lavance">Si vous avez de l&#39;avance</h2>
+<p>Aidez votre partenaire, puis votre voisin.</p>
+<p>Ensuite, ouvrez le workflow « Offre reçue » sans rien lancer, et lisez les notes de couleur de gauche à droite. Cherchez le cadre où une IA intervient, et celui qui annonce « Ici, pas d&#39;IA ».</p>
+<h2 id="et-chez-vous">Et chez vous ?</h2>
+<p>Quelques gestes suffisent à ouvrir une boîte e-mail à un outil en ligne. Dans votre organisation, qui a le droit de faire ce geste avec une boîte professionnelle, et qui le saurait si quelqu&#39;un le faisait demain ?</p>
+<p><strong>Arrêtez-vous ici.</strong> Le formateur fait le point avec la salle avant l&#39;étape 3.</p>
+<nav class="step-nav" aria-label="Étape précédente et étape suivante"><a class="step-nav-link step-nav-previous" href="../01-agent-au-travail/index.html"><span class="step-nav-label">Étape précédente</span><span class="step-nav-title">1. L&#39;agent au travail</span></a><a class="step-nav-link step-nav-next" href="../03-meme-tache-deux-facons/index.html"><span class="step-nav-label">Étape suivante</span><span class="step-nav-title">3. Même tâche, deux façons</span></a></nav>
+</article></main>
+<footer class="site-footer"><p>Une IA qui agit. Une entreprise qui garde les commandes.</p><p>Support des participants · hi-ha.be</p></footer>
+</body>
+</html>
