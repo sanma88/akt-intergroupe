@@ -205,12 +205,17 @@ article details h3:first-of-type { margin-top: 1rem; }
 .download-button::before { content: "↓"; font-weight: 700; }
 .download-button:hover { background: var(--hh-text); border-color: var(--hh-text); color: #ffffff; }
 .download-button:focus-visible { outline: 3px solid var(--hh-primary); outline-offset: 3px; }
-ul:has(> li > .download-button) { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
-ul:has(> li > .download-button) > li { margin: 0; padding: 0; }
-ul:has(> li > .download-button) > li::before, ul:has(> li > .download-button) > li::marker { content: none; }
+/* Boutons de lien externe : un lien https dont le libelle commence par « Ouvrir ». Contour, pour se distinguer des telechargements. */
+.link-button { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2.9rem; padding: 0.6rem 1.15rem; background: var(--hh-surface); border: 2px solid var(--hh-accent); border-radius: var(--radius); color: var(--hh-accent); font: 600 0.98rem/1.3 var(--font-body); text-decoration: none; }
+.link-button::after { content: "↗"; font-weight: 700; }
+.link-button:hover { background: var(--hh-accent-surface); color: var(--hh-text); }
+.link-button:focus-visible { outline: 3px solid var(--hh-primary); outline-offset: 3px; }
+ul:has(> li > .download-button), ul:has(> li > .link-button) { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
+ul:has(> li > .download-button) > li, ul:has(> li > .link-button) > li { margin: 0; padding: 0; }
+ul:has(> li > .download-button) > li::before, ul:has(> li > .download-button) > li::marker, ul:has(> li > .link-button) > li::before, ul:has(> li > .link-button) > li::marker { content: none; }
 
 @media print {
-  .download-button { background: none; border-color: currentColor; color: var(--hh-text); }
+  .download-button, .link-button { background: none; border-color: currentColor; color: var(--hh-text); }
   @page { margin: 16mm; }
   :root { font-size: 10.5pt; }
   body { background: #ffffff; }
