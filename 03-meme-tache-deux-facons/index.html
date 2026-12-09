@@ -23,7 +23,7 @@
 <p>À la fin de cette page, vous avez deux réponses à cette question, vous avez vérifié chacune dans les documents, et vous savez dire qui a lu quoi.</p>
 <h2 id="ce-quil-vous-faut">Ce qu&#39;il vous faut</h2>
 <ul class="task-list" role="list">
-<li class="task"><input type="checkbox" id="tache-1" aria-labelledby="tache-1-texte"><div class="task-body" id="tache-1-texte">Votre e-mail de test de l&#39;étape 2 est arrivé, ou votre rôle sur trace est fixé.</div></li>
+<li class="task"><input type="checkbox" id="tache-1" aria-labelledby="tache-1-texte"><div class="task-body" id="tache-1-texte">Votre e-mail de test de l&#39;étape 2 est arrivé, ou vous suivez l&#39;exercice avec votre partenaire ou le binôme voisin désigné par le formateur.</div></li>
 <li class="task"><input type="checkbox" id="tache-2" aria-labelledby="tache-2-texte"><div class="task-body" id="tache-2-texte">Vous savez si vous êtes A ou B dans votre binôme.</div></li>
 <li class="task"><input type="checkbox" id="tache-3" aria-labelledby="tache-3-texte"><div class="task-body" id="tache-3-texte">La page <a href="../07-dossier-de-nadia/index.html">Le dossier de Nadia</a> est ouverte dans un onglet.</div></li>
 <li class="task"><input type="checkbox" id="tache-4" aria-labelledby="tache-4-texte"><div class="task-body" id="tache-4-texte">Une note ouverte sur votre portable, pour votre prédiction et votre note d&#39;observation.</div></li>
@@ -35,6 +35,8 @@ La réponse attendue : l&#39;agent. Le formateur n&#39;avait donné qu&#39;une 
 <p>La question est la même pour les deux machines :</p>
 <div class="code-block"><div class="code-tools"><button type="button" class="copy-button" aria-label="Copier le bloc 1" aria-describedby="code-1-status" data-copy="code-1">Copier</button><span class="copy-status" id="code-1-status" role="status" aria-live="polite"></span></div><pre tabindex="0" aria-label="Bloc à copier 1"><code id="code-1">L&#39;offre A respecte-t-elle les critères du comité, et que coûte-t-elle sur trois ans ?</code></pre></div>
 <p>Attendez le signal du formateur pour lancer. La salle part en deux groupes, pour ne pas solliciter le modèle tous au même instant.</p>
+<p>Avec un seul poste prêt, A conduit l&#39;agent pendant que B observe et écrit sa note, puis B conduit le workflow pendant que A observe et écrit la sienne. Les deux montages sont dans le même espace n8n. La personne titulaire du compte garde sa session ouverte et reste à côté, sans partager d&#39;identifiant.</p>
+<p>Sans poste prêt, vous rejoignez le binôme voisin désigné par le formateur. Vous suivez sur son écran et chacun écrit ses propres décisions dans sa note, sans manipuler.</p>
 <h2 id="si-vous-etes-a-lagent">Si vous êtes A : l&#39;agent</h2>
 <ol class="steps" role="list">
 <li data-step="1"><div class="step-body"><p><strong>Prédisez.</strong> Le dossier compte neuf documents. Écrivez dans votre note ceux que l&#39;assistant devrait ouvrir pour bien répondre.</p>
@@ -66,7 +68,7 @@ La réponse attendue : l&#39;agent. Le formateur n&#39;avait donné qu&#39;une 
 </div></li>
 </ol>
 <h2 id="votre-note-dobservation">Votre note d&#39;observation</h2>
-<p>Chacun écrit la sienne, seul, dans sa note sur le portable, sur l&#39;approche qu&#39;il a conduite ou suivie sur trace. Dans le détail de cette exécution, comptez les passages dans le nœud « Modèle NVIDIA ». Sur trace, relevez seulement le nombre qui y est visible ; s&#39;il manque, écrivez « non relevé ».</p>
+<p>Chacun écrit la sienne, seul, dans sa note sur le portable, sur l&#39;approche qu&#39;il a conduite ou observée. Précisez ce que vous avez manipulé vous-même et ce que vous avez seulement observé. Dans le détail de cette exécution, comptez les passages dans le nœud « Modèle NVIDIA ». Si ce nombre n&#39;est pas visible, écrivez « non relevé ».</p>
 <ul>
 <li>Quelles étapes la machine a-t-elle suivies, et qui les avait choisies ?</li>
 <li>Combien de fois le modèle a-t-il été appelé ?</li>
@@ -133,7 +135,7 @@ La réponse attendue : l&#39;agent. Le formateur n&#39;avait donné qu&#39;une 
 <p>Dans cet essai de préparation, le workflow rapporte bien le prix initial, mais manque le nouveau prix de Nadia. L&#39;agent a trouvé l&#39;avenant. Pour votre exécution, vérifiez les documents ouverts et le montant annoncé, comme demandé au geste 4.</p>
 </div>
 <h3 id="ce-que-cela-coute-de-chaque-cote">Ce que cela coûte de chaque côté</h3>
-<p>Lors de la préparation, le journal de l&#39;agent montrait un appel à « Lister les documents » et cinq appels à « Lire un document ». Chaque nouveau choix de l&#39;agent sollicite le modèle. Gardez pour l&#39;étape 5 les nombres d&#39;appels au modèle que vous avez réellement comptés dans votre exécution ou relevés sur la trace.</p>
+<p>Lors de la préparation, le journal de l&#39;agent montrait un appel à « Lister les documents » et cinq appels à « Lire un document ». Chaque nouveau choix de l&#39;agent sollicite le modèle. Gardez pour l&#39;étape 5 les nombres d&#39;appels au modèle que vous avez réellement comptés dans l&#39;exécution que vous avez conduite ou observée.</p>
 <h3 id="si-votre-assistant-a-repondu-conforme-51-000">Si votre assistant a répondu « conforme, 51 000 € »</h3>
 <p>Il a peut-être manqué l&#39;avenant. Vérifiez dans le journal, c&#39;est-à-dire le détail de l&#39;exécution, quels documents il a ouverts : le montant seul ne permet pas de connaître la cause. S&#39;il a lu l&#39;avenant, comparez son raisonnement aux chiffres du document. Signalez ce que vous avez observé au formateur. Un agent choisit son chemin : d&#39;un essai à l&#39;autre, il peut ne pas ouvrir l&#39;avenant.</p>
 <h2 id="si-ca-ne-marche-pas">Si ça ne marche pas</h2>
